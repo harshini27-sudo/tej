@@ -1,0 +1,114 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #0d91c9;
+}
+
+header {
+	background-color: #100a0a;
+	color: #fdf9f9;
+	padding: 20px;
+	text-align: center;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px;
+}
+
+.cakes {
+	background-color: #d03ae1;
+	padding: 20px;
+	border: 1px solid #ddd;
+	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cakes ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.cakes li {
+	margin-bottom: 20px;
+}
+
+.cakes img {
+	width: 100%;
+	height: 150px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+
+.cakes h3 {
+	font-size: 18px;
+	margin-top: 10px;
+}
+
+.cakes p {
+	font-size: 16px;
+	color: #0c0c0c;
+}
+
+.order {
+	background-color: #fff;
+	padding: 20px;
+	border: 1px solid #ddd;
+	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+	margin-top: 20px;
+}
+
+.order form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.order label {
+	margin-bottom: 10px;
+}
+
+.order input[type="text"], .order input[type="email"] {
+	width: 100%;
+	height: 40px;
+	margin-bottom: 20px;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+
+.order select {
+	width: 100%;
+	height: 40px;
+	margin-bottom: 20px;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+
+.order select {
+	width: 100%;
+	height: 40px;
+	margin-bottom: 20px;
+	padding: 10px;
+	border: 1px solid #ccc;
+}
+
+.order input[type="submit"] {
+	background-color: #333;
+	color: #fff;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.order input[type="submit"]:hover {
+	background-color: #555;
+}
+.order input[type="number"] {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
